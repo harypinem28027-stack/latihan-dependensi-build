@@ -1,0 +1,16 @@
+{
+  "name": "latihan-dependensi-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Latihan pengelolaan dependensi dan build - Harry Emerson Pinem (E41250009)",
+  "main": "index.js",
+  "engines": { "node": ">=20.11.1" },
+  "scripts": {
+    "start": "node index.js",
+    "build": "node --check index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "4.22.3"
+  }
+}

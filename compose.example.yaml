@@ -1,0 +1,7 @@
+services:
+  service-a:
+    build: ./examples/service-a
+    ports: ["3001:3000"]
+  service-b:
+    build: ./examples/service-b
+    ports: ["3002:3000"]
