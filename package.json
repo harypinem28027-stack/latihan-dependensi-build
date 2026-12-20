@@ -1,0 +1,33 @@
+{
+  "name": "latihan-dependensi-build",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Latihan pengelolaan dependensi dan build - Harry Emerson Pinem (E41250009)",
+  "main": "index.js",
+  "engines": {
+    "node": ">=20.11.1"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "build": "node --check index.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "express": "4.22.3"
+  },
+  "directories": {
+    "doc": "docs",
+    "example": "examples",
+    "test": "test"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/harypinem28027-stack/latihan-dependensi-build.git"
+  },
+  "keywords": [],
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/harypinem28027-stack/latihan-dependensi-build/issues"
+  },
+  "homepage": "https://github.com/harypinem28027-stack/latihan-dependensi-build#readme"
+}
